@@ -18,7 +18,7 @@ public class EmployeeServiceImpl implements EmpolyeeService {
         EmployeeDto dto1 = new EmployeeDto();
         dto1.setId(1L);
         dto1.setName("Mizhab");
-        dto1.setEmail("mizhab@gmail.com");
+        dto1.setEmail("mizhab@example.com");
         dto1.setDept("IT");
 
         EmployeeDto dto2 = new EmployeeDto();
